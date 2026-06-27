@@ -1,0 +1,9 @@
+{
+  "name": "quant",
+  "version": "1.0.0",
+  "description": "量化基金助手 - 个人基金持仓可视化与预测系统",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.js"
+  }
+}
